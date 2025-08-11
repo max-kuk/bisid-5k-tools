@@ -1,4 +1,4 @@
-# Code for the BiSID-5k Dataset
+# Code for BiSID-5k Dataset
 
 The **[BiSID-5k](https://doi.org/10.25532/OPARA-810)** dataset processing pipeline consists of several steps to prepare the dataset for training classifiers on bimodal images (RGB + hyperspectral). This repository provides scripts and instructions to segment images, build datasets, and train various classifiers.
 
