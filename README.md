@@ -68,7 +68,6 @@ To cite the BiSID-5k dataset in your work, please use the following BibTeX entry
   doi = {10.25532/OPARA-810},
   url = {https://opara.zih.tu-dresden.de/handle/123456789/1410},
   author = {Kukushkin,  Maksim and Bogdan,  Martin and Goertz,  Simon and Callsen,  Jan-Ole and Oldenburg,  Eric and Enders,  Matthias and Schmid,  Thomas},
-  keywords = {2::23::207},
   title = {BiSID-5k: A Bimodal Image Dataset for Seed Classification from the Visible and Near-Infrared Spectrum},
   publisher = {Universit\"{a}t Leipzig},
   year = {2025},
